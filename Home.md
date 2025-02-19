@@ -1,1 +1,1 @@
-# Documentation is available [here](https://github.com/afska/gba-link-connection/tree/master/docs).
+# Documentation about protocols is [here](https://github.com/afska/gba-link-connection/tree/master/docs).
