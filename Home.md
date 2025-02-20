@@ -64,7 +64,7 @@ The library provides the `getLinkCable()` and `getLinkWireless()` methods to ret
 
 ### Why is sending `0` or `0xFFFF` not allowed?
 
-Because 👾 _LinkCable_ doesn't allow it, and if I allowed it here, it wouldn't be so Universal, right? That said, you can always use `getLinkWireless()->send(...)` and send any 16-bit word.
+Because 👾 _LinkCable_ doesn't allow it, and if I allowed it here, it wouldn't be so Universal, right? That said, you can always use `getLinkWireless()->send(...)` and send any 16-bit word in wireless mode.
 
 ### Why do I have packet loss?
 
