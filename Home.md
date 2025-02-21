@@ -102,13 +102,15 @@ By design, if a player disconnects, the room is closed. The hardware allows it t
 
 🌎 _LinkUniversal_'s autopairing can be very handy here, but keep in mind that player IDs are not preserved, so you need to build a system where each player has a sticky ID, independent from the assigned hardware ID.
 
-## 💻 LinkCableMultiboot
+## 💻 LinkCableMultiboot / 📡 LinkWirelessMultiboot
 
 ### What's the difference between the sync and async versions?
 
 The sync version is simpler (with one method call you can send the whole ROM and get the result), but blocks the system until completion. It also uses the _MultiBoot SWI_, which prevents music from being played easily since it requires DMA to be disabled. The async version is what games probably want: it's slower, but allows animations and music to be played.
 
-## 📡 LinkWirelessMultiboot
+### Where can I get example code for the async versions?
+
+Check out the [LinkUniversal_real](https://github.com/afska/gba-link-universal-real) example code.
 
 ### How do I maintain the wireless room alive when sending a multiboot program?
 
