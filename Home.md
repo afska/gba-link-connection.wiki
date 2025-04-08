@@ -70,7 +70,7 @@ Because 👾 _LinkCable_ doesn't allow it, and if I allowed it here, it wouldn't
 
 You shouldn't, so please check:
 
-- that [your interrupt handler doesn't miss interrupts](https://github.com/afska/gba-link-connection-temp/wiki#im-using-libtonc-and-these-libraries-disconnect-like-crazy).
+- that [your interrupt handler doesn't miss interrupts](https://github.com/afska/gba-link-connection/wiki#im-using-libtonc-and-these-libraries-disconnect-like-crazy).
 - that `LINK_CABLE_ISR_SERIAL` is called on time, when using a _Link Cable_, since it's time-sensitive. That means, be careful with DMA usage (which stops the CPU), and write short interrupt handlers. Alternatively, you can activate nested interrupts by setting `REG_IME=1` at the start of your handlers, but beware of race conditions!
 - that the `retransmission` option is enabled, when using a _Wireless Adapter_.
 - that you empty your message queue (aka `canRead()` returns `false`) before every new `sync()` call.
