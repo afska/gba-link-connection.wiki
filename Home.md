@@ -94,13 +94,13 @@ These compile-time constants could affect performance significantly:
 
 If the room reaches its maximum number of allowed players, this is done automatically. If you want to implement a screen where players join the room waiting for others until everyone is ready, and then close the server, you can do it by calling `closeServer()`.
 
-### If a player leaves a game, how can it re-enter?
+### If a player leaves the game, how can it re-enter?
 
-By design, if a player disconnects, the room is closed. The hardware allows it though, since it has a slot system where -for example- players `2` and `4` can be connected but `3` is offline, but you'd have to implement it yourself using 🔧📻 _LinkRawWireless_ (and lose most of the features that 📻 _LinkWireless_ handles for you like _retransmission_, or _forwarding_).
+By design, if a player disconnects, the room is terminated and the game ends. The hardware allows reconnections though, since it has a slot system where -for example- players `2` and `4` can be connected but `3` is offline, but you'd have to implement it yourself using 🔧📻 _LinkRawWireless_ (and lose most of the features that 📻 _LinkWireless_ handles for you like _retransmission_, or _forwarding_).
 
-### ...But then... how do I handle reconnections?
+### What if I want to implement a reconnection system?
 
-🌎 _LinkUniversal_'s autopairing can be very handy here, but keep in mind that player IDs are not preserved, so you need to build a system where each player has a sticky ID, independent from the assigned hardware ID.
+🌎 _LinkUniversal_'s autopairing can be very handy here, but keep in mind that player IDs are not preserved. You'd need to build a system where each player has a sticky ID, independent from the assigned hardware ID.
 
 ## 💻 LinkCableMultiboot / 📡 LinkWirelessMultiboot
 
