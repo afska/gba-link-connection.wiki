@@ -82,7 +82,7 @@ You shouldn't, so please check:
 - 👾 _LinkCable_ shouldn't eat too much CPU (like ~5%) in any normal usages.
 - 📻 _LinkWireless_, in its default configuration, takes ~5% when placing ISR code in IWRAM and ~10% when in ROM, though this depends on a lot of factors like send interval, number of players, retransmission/forwarding options, etc.
 
-You can use the `LinkUniversal_stress.gba` and `LinkWireless_prof_*.gba` roms to check the total cycles consumed by ISRs per frame. 
+You can use the `LinkUniversal_stress.gba` and `LinkWireless_prof_*.gba` roms to check how many cycles ISRs consume per frame.
 
 These compile-time constants could affect performance significantly:
 - `LINK_WIRELESS_PUT_ISR_IN_IWRAM_*`
