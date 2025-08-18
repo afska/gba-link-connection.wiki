@@ -117,3 +117,7 @@ Check out the [LinkUniversal_real](https://github.com/afska/gba-link-universal-r
 Both sync and async versions of the library have a `keepConnectionAlive` configuration option that keeps the _Wireless Adapter_ alive after the transfer is completed. Then, when the others boot the received ROM, they can call `linkWireless->restoreExistingConnection()` to initialize 📻 _LinkWireless_ from the existing connection. The same is possible in 🌎 _LinkUniversal_ using the `LinkUniversal::Protocol::WIRELESS_RESTORE_EXISTING` protocol.
 
 Remember that the other consoles need some time to boot the game, so it's recommended to use high timeouts at first. Once everyone sends messages indicating they are alive, you can set a tighter timeout with `linkWireless->config.timeout` and call `linkWireless->resetTimeout()`.
+
+### How do I know if a ROM was booted via _Link Cable_ or _Wireless Adapter_?
+
+On boot, you can check check `LinkWireless::isWirelessMultibootRom()`.
