@@ -120,4 +120,4 @@ Remember that the other consoles need some time to boot the game, so it's recomm
 
 ### How do I know if a ROM was booted via _Link Cable_ or _Wireless Adapter_?
 
-On boot, you can check check `LinkWireless::isWirelessMultibootRom()`.
+On boot, you can check `LinkWireless::isWirelessMultibootRom()`.
